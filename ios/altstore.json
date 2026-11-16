@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.5.4",
+          "buildVersion": "8",
+          "date": "2026-11-16",
+          "localizedDescription": "✦ TP QRs now only open in TP Browser: other camera apps just see “Scan with TP Browser”, and the link stays scrambled\n🎆 Scanning one in TP Browser still plays the TP QR animation and shows where the link goes before you open it",
+          "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.4.ipa",
+          "size": 365694,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.5.3",
           "buildVersion": "7",
           "date": "2026-11-16",
@@ -111,11 +120,11 @@
           "NSSpeechRecognitionUsageDescription": "Turns what you say into text when you tap 🎤 in search or TP AI."
         }
       },
-      "version": "2.5.3",
+      "version": "2.5.4",
       "versionDate": "2026-11-16",
-      "versionDescription": "✦ TP QR: in the QR code sheet, switch to ✦ TP QR for a code in TP’s colours with the TP logo. Any camera still opens it\n🎆 Scan a TP QR with TP Browser’s scanner for a special animation: the code bursts into sparks that swirl into the TP logo and show who it’s from\n🔒 Links still never open by themselves: after the animation, TP shows where the link goes first. (Scanning TP QRs on iPhone and iPad needs the TP Browser 2.5.3 app: update it in SideStore or AltStore)",
-      "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.3.ipa",
-      "size": 364126
+      "versionDescription": "✦ TP QRs now only open in TP Browser: other camera apps just see “Scan with TP Browser”, and the link stays scrambled\n🎆 Scanning one in TP Browser still plays the TP QR animation and shows where the link goes before you open it",
+      "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.4.ipa",
+      "size": 365694
     }
   ],
   "news": []
