@@ -1,14 +1,13 @@
 {
-  "version": "2.4.2",
-  "versionCode": 20402,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.2.apk",
-  "sha256": "2c84e5d7f7f5ab2f36f972219f74803d5fb1e2a8445f7c8bb85a476275636869",
-  "date": "2026-11-12",
+  "version": "2.4.3",
+  "versionCode": 20403,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.3.apk",
+  "sha256": "83de5ca184e4988958f61df2055cdb7ad971a6310e921cd84a8af7cda0556828",
+  "date": "2026-11-16",
   "minAndroid": 24,
   "notes": [
-    "📷 Scan QR codes: tap the scan button in search, or ⋮ › Scan QR code. TP shows where a link goes before you open it",
-    "📶 Wi-Fi codes show the network name and password, ready to copy. Phone numbers, emails, places and PromptPay codes are recognised too",
-    "🖼️ Scan a photo: read a QR code from a screenshot or picture, even without the camera",
-    "✦ TP AI is back to how it was before the last update"
+    "✦ TP QR: in the QR code sheet, switch to ✦ TP QR for a code in TP’s colours with the TP logo. Any camera still opens it",
+    "🎆 Scan a TP QR with TP Browser’s scanner for a special animation: the code bursts into sparks that swirl into the TP logo and show who it’s from",
+    "🔒 Links still never open by themselves: after the animation, TP shows where the link goes first"
   ]
 }
