@@ -1,22 +1,21 @@
 {
-  "version": "2.5.2",
-  "versionCode": 20502,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.2.json",
-  "sha256": "ff27420072796e7da1e14e049d3779c0d59f60b2b9ae70feba6044334e625b76",
+  "version": "2.5.3",
+  "versionCode": 20503,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.3.json",
+  "sha256": "f64454348da490ebf852b1eb3831d606447813300235127b7667b7cfe178e4c5",
   "minApp": 1,
-  "date": "2026-11-12",
+  "date": "2026-11-16",
   "notes": [
-    "📷 Scan QR codes with Apple’s own code reader: tap the scan button in search, or ⋮ › Scan QR code. TP shows where a link goes before you open it",
-    "📶 Wi-Fi codes show the network name and password, ready to copy. Phone numbers, emails, places and PromptPay codes are recognised too",
-    "🖼️ Scan a photo: read a QR code from a screenshot or picture. (The scanner comes with the TP Browser 2.5.2 app: update it in SideStore or AltStore)",
-    "✦ TP AI is back to how it was before the last update"
+    "✦ TP QR: in the QR code sheet, switch to ✦ TP QR for a code in TP’s colours with the TP logo. Any camera still opens it",
+    "🎆 Scan a TP QR with TP Browser’s scanner for a special animation: the code bursts into sparks that swirl into the TP logo and show who it’s from",
+    "🔒 Links still never open by themselves: after the animation, TP shows where the link goes first. (Scanning TP QRs on iPhone and iPad needs the TP Browser 2.5.3 app: update it in SideStore or AltStore)"
   ],
   "app": {
-    "version": "2.5.2",
-    "build": 6,
-    "ipa": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.2.ipa",
-    "sha256": "896281766a1e9831e605b2038d15ecd5f21eda304e26eb7c6fab2cc1a6c019ab",
-    "size": 352483,
+    "version": "2.5.3",
+    "build": 7,
+    "ipa": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.3.ipa",
+    "sha256": "d5c60b53ec8479c3a6434c1ab90444c1e768dac783a45526acc0d9079d704e2c",
+    "size": 364126,
     "minOS": "15.0"
   },
   "source": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/altstore.json"

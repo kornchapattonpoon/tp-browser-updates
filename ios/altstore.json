@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.5.3",
+          "buildVersion": "7",
+          "date": "2026-11-16",
+          "localizedDescription": "✦ TP QR: in the QR code sheet, switch to ✦ TP QR for a code in TP’s colours with the TP logo. Any camera still opens it\n🎆 Scan a TP QR with TP Browser’s scanner for a special animation: the code bursts into sparks that swirl into the TP logo and show who it’s from\n🔒 Links still never open by themselves: after the animation, TP shows where the link goes first. (Scanning TP QRs on iPhone and iPad needs the TP Browser 2.5.3 app: update it in SideStore or AltStore)",
+          "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.3.ipa",
+          "size": 364126,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.5.2",
           "buildVersion": "6",
           "date": "2026-11-12",
@@ -102,11 +111,11 @@
           "NSSpeechRecognitionUsageDescription": "Turns what you say into text when you tap 🎤 in search or TP AI."
         }
       },
-      "version": "2.5.2",
-      "versionDate": "2026-11-12",
-      "versionDescription": "📷 Scan QR codes with Apple’s own code reader: tap the scan button in search, or ⋮ › Scan QR code. TP shows where a link goes before you open it\n📶 Wi-Fi codes show the network name and password, ready to copy. Phone numbers, emails, places and PromptPay codes are recognised too\n🖼️ Scan a photo: read a QR code from a screenshot or picture. (The scanner comes with the TP Browser 2.5.2 app: update it in SideStore or AltStore)\n✦ TP AI is back to how it was before the last update",
-      "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.2.ipa",
-      "size": 352483
+      "version": "2.5.3",
+      "versionDate": "2026-11-16",
+      "versionDescription": "✦ TP QR: in the QR code sheet, switch to ✦ TP QR for a code in TP’s colours with the TP logo. Any camera still opens it\n🎆 Scan a TP QR with TP Browser’s scanner for a special animation: the code bursts into sparks that swirl into the TP logo and show who it’s from\n🔒 Links still never open by themselves: after the animation, TP shows where the link goes first. (Scanning TP QRs on iPhone and iPad needs the TP Browser 2.5.3 app: update it in SideStore or AltStore)",
+      "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.3.ipa",
+      "size": 364126
     }
   ],
   "news": []
