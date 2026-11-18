@@ -1,12 +1,12 @@
 {
-  "version": "2.4.4",
-  "versionCode": 20404,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.4.apk",
-  "sha256": "95daf9660aafa14b360a2b516d765efa6799897fb2437363d29be3547ea2ad49",
-  "date": "2026-11-16",
+  "version": "2.4.5",
+  "versionCode": 20405,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.5.apk",
+  "sha256": "44fb0cd87ef97cbf159dd84c56405d997ea009d3f086b999b0773aaa673d192c",
+  "date": "2026-11-18",
   "minAndroid": 24,
   "notes": [
-    "✦ TP QRs now only open in TP Browser: other camera apps just see “Scan with TP Browser”, and the link stays scrambled",
-    "🎆 Scanning one in TP Browser still plays the TP QR animation and shows where the link goes before you open it"
+    "🎚️ New Graphics slider in Settings: slide left for speed (no animations and solid glass, easier on older phones and battery), or right for Max (stronger glass, a moving glow on the wallpaper and bigger effects). The middle is TP Browser’s usual look",
+    "🫧 The slider glides smoothly under your finger and changes the look live as you slide"
   ]
 }
