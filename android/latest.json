@@ -1,12 +1,13 @@
 {
-  "version": "2.4.5",
-  "versionCode": 20405,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.5.apk",
-  "sha256": "44fb0cd87ef97cbf159dd84c56405d997ea009d3f086b999b0773aaa673d192c",
+  "version": "2.4.6",
+  "versionCode": 20406,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.6.apk",
+  "sha256": "1c49aec608880ab80166edb77d4cebb0cf3070d94d3686078a52c9ac06e2a0ac",
   "date": "2026-11-18",
   "minAndroid": 24,
   "notes": [
-    "🎚️ New Graphics slider in Settings: slide left for speed (no animations and solid glass, easier on older phones and battery), or right for Max (stronger glass, a moving glow on the wallpaper and bigger effects). The middle is TP Browser’s usual look",
-    "🫧 The slider glides smoothly under your finger and changes the look live as you slide"
+    "🚀 The Graphics slider now goes way past Max: Ultra, Extreme, Insane, Cosmic and Beyond",
+    "✨ Past Max: sparkles where you tap, jelly buttons, 3D screens, a rainbow glow round the address bar, a glowing finger trail, drifting stars and an aurora, and at Beyond shooting stars and rainbow-edged glass",
+    "🔋 These use a lot more battery and can make your phone warm. Slide back any time; if you had Max before, you still have Max"
   ]
 }
