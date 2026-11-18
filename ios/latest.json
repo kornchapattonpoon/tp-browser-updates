@@ -1,20 +1,20 @@
 {
-  "version": "2.5.4",
-  "versionCode": 20504,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.4.json",
-  "sha256": "2f63564bc6afedc12d8312142cc0926fc147a62297b0f40fcc193cae17c9cd2c",
+  "version": "2.5.5",
+  "versionCode": 20505,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.5.json",
+  "sha256": "ea72067893735606d4ca136616d18698971318e0ac6e35ea2ce065677ef609f7",
   "minApp": 1,
-  "date": "2026-11-16",
+  "date": "2026-11-18",
   "notes": [
-    "✦ TP QRs now only open in TP Browser: other camera apps just see “Scan with TP Browser”, and the link stays scrambled",
-    "🎆 Scanning one in TP Browser still plays the TP QR animation and shows where the link goes before you open it"
+    "🎚️ New Graphics slider in Settings: slide left for speed (no animations and solid glass, easier on older phones and battery), or right for Max (stronger glass, a moving glow on the wallpaper and bigger effects). The middle is TP Browser’s usual look",
+    "🫧 The slider glides smoothly under your finger and changes the look live as you slide"
   ],
   "app": {
-    "version": "2.5.4",
+    "version": "2.5.5",
     "build": 8,
-    "ipa": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.4.ipa",
-    "sha256": "346527598e92c568a412cdeea01ef3ecd24878d8639fd578c38cab07b17d6e46",
-    "size": 365694,
+    "ipa": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.5.ipa",
+    "sha256": "8776e2696026c1179866c038a529149f41e1e8277d04cbd42601901ef9808760",
+    "size": 370257,
     "minOS": "15.0"
   },
   "source": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/altstore.json"

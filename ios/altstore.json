@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.5.5",
+          "buildVersion": "8",
+          "date": "2026-11-18",
+          "localizedDescription": "🎚️ New Graphics slider in Settings: slide left for speed (no animations and solid glass, easier on older phones and battery), or right for Max (stronger glass, a moving glow on the wallpaper and bigger effects). The middle is TP Browser’s usual look\n🫧 The slider glides smoothly under your finger and changes the look live as you slide",
+          "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.5.ipa",
+          "size": 370257,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.5.4",
           "buildVersion": "8",
           "date": "2026-11-16",
@@ -99,15 +108,6 @@
           "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.2.2.ipa",
           "size": 285148,
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.2.1",
-          "buildVersion": "1",
-          "date": "2026-11-01",
-          "localizedDescription": "📱 TP Browser is on iPhone and iPad: the same home page, Spaces, TP Shield, Focus mode and TP AI as on your other devices\n🗣️ Tap 🎤 to ask TP AI out loud and it answers out loud. Type and it stays quiet\n🔄 Updates itself: new versions of TP’s screens download in the background and finish when you tap Restart & update",
-          "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.2.1.ipa",
-          "size": 278318,
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -120,11 +120,11 @@
           "NSSpeechRecognitionUsageDescription": "Turns what you say into text when you tap 🎤 in search or TP AI."
         }
       },
-      "version": "2.5.4",
-      "versionDate": "2026-11-16",
-      "versionDescription": "✦ TP QRs now only open in TP Browser: other camera apps just see “Scan with TP Browser”, and the link stays scrambled\n🎆 Scanning one in TP Browser still plays the TP QR animation and shows where the link goes before you open it",
-      "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.4.ipa",
-      "size": 365694
+      "version": "2.5.5",
+      "versionDate": "2026-11-18",
+      "versionDescription": "🎚️ New Graphics slider in Settings: slide left for speed (no animations and solid glass, easier on older phones and battery), or right for Max (stronger glass, a moving glow on the wallpaper and bigger effects). The middle is TP Browser’s usual look\n🫧 The slider glides smoothly under your finger and changes the look live as you slide",
+      "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.5.ipa",
+      "size": 370257
     }
   ],
   "news": []
