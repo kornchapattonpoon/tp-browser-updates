@@ -1,0 +1,106 @@
+rules_version = '2';
+
+// TP Browser accounts: who can read and write what.
+// Paste all of this into Firebase console › Firestore Database › Rules, then press Publish.
+//
+//   profiles/{uid}              your name, photo and friend code. Anyone signed in can read one by its id
+//                               (they get the id from your friend code), nobody can list them all.
+//   codes/{code}                friend code → whose it is.
+//   requests/{from}_{to}        friend requests. Only the two people can see them.
+//   users/{uid}/friends/{fid}   your friends. Only you can read them. Someone becomes your friend only
+//                               when one of you accepts the other's request.
+//   users/{uid}/blocked/{bid}   people you blocked: they can't send you requests or pages.
+//   users/{uid}/inbox/{id}      pages your friends sent you. Only friends can send.
+//   users/{uid}/sync/data       your favorites and settings. Only you.
+// Everything else is closed.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function me() { return request.auth.uid; }
+    function data() { return request.resource.data; }
+    function shortText(v, max) { return v is string && v.size() <= max; }
+    function personName(v) { return v is string && v.size() > 0 && v.size() <= 40; }
+    function photoUrl(v) { return v is string && v.size() <= 600 && (v == '' || v.matches('https://[^\\s"<>]+')); }
+    function friendCode(v) { return v is string && v.matches('[2-9A-HJ-NP-Z]{8}'); }
+
+    match /profiles/{uid} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create, update: if signedIn() && me() == uid
+        && data().keys().hasOnly(['name', 'photo', 'code', 'updated'])
+        && personName(data().name) && photoUrl(data().photo) && friendCode(data().code) && data().updated is int
+        && getAfter(/databases/$(database)/documents/codes/$(data().code)).data.uid == uid;
+      allow delete: if signedIn() && me() == uid;
+    }
+
+    match /codes/{code} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if signedIn() && friendCode(code) && data().keys().hasOnly(['uid']) && data().uid == me();
+      allow update: if false;
+      allow delete: if signedIn() && resource.data.uid == me();
+    }
+
+    match /requests/{rid} {
+      allow get: if signedIn() && (rid.split('_')[0] == me() || rid.split('_')[1] == me());
+      allow list: if signedIn() && (resource.data.to == me() || resource.data.from == me());
+      allow create: if signedIn()
+        && data().keys().hasOnly(['from', 'to', 'fromName', 'fromPhoto', 'fromCode', 'toName', 'created'])
+        && data().from == me() && data().to is string && data().to != me()
+        && rid == me() + '_' + data().to
+        && personName(data().fromName) && photoUrl(data().fromPhoto) && friendCode(data().fromCode)
+        && (!('toName' in data()) || shortText(data().toName, 40))
+        && data().created is int
+        && exists(/databases/$(database)/documents/profiles/$(data().to))
+        && !exists(/databases/$(database)/documents/users/$(data().to)/blocked/$(me()));
+      allow update: if false;
+      allow delete: if signedIn() && (resource.data.from == me() || resource.data.to == me());
+    }
+
+    match /users/{uid} {
+
+      function friendEntry(fid) {
+        return data().keys().hasOnly(['uid', 'name', 'photo', 'code', 'since'])
+          && data().uid == fid && personName(data().name) && photoUrl(data().photo)
+          && friendCode(data().code) && data().since is int;
+      }
+
+      match /friends/{fid} {
+        allow read: if signedIn() && me() == uid;
+        // Accepting fid's request adds them to your list (and you to theirs, below).
+        allow create: if signedIn() && friendEntry(fid) && (
+          (me() == uid && exists(/databases/$(database)/documents/requests/$(fid + '_' + uid)))
+          || (me() == fid && exists(/databases/$(database)/documents/requests/$(uid + '_' + fid))));
+        // You can tidy your own list, and your friend can update or remove their own entry in it.
+        allow update: if signedIn() && (me() == uid || me() == fid) && friendEntry(fid);
+        allow delete: if signedIn() && (me() == uid || me() == fid);
+      }
+
+      match /blocked/{bid} {
+        allow read, write: if signedIn() && me() == uid;
+      }
+
+      match /inbox/{mid} {
+        allow read, delete: if signedIn() && me() == uid;
+        allow create: if signedIn() && data().from == me()
+          && exists(/databases/$(database)/documents/users/$(uid)/friends/$(me()))
+          && data().keys().hasOnly(['from', 'fromName', 'url', 'title', 'created'])
+          && personName(data().fromName) && shortText(data().title, 200)
+          && data().url is string && data().url.size() <= 2000 && data().url.matches('https?://.+')
+          && data().created is int;
+        allow update: if false;
+      }
+
+      match /sync/{part} {
+        allow read, delete: if signedIn() && me() == uid;
+        allow create, update: if signedIn() && me() == uid && part == 'data'
+          && data().keys().hasOnly(['favorites', 'favoritesAt', 'settings', 'settingsAt', 'device'])
+          && (!('favorites' in data()) || shortText(data().favorites, 400000))
+          && (!('settings' in data()) || shortText(data().settings, 200000))
+          && shortText(data().device, 40);
+      }
+    }
+  }
+}

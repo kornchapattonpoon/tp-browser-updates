@@ -1,14 +1,15 @@
 {
-  "version": "2.5.6",
-  "versionCode": 20506,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.6.json",
-  "sha256": "7e8dcefa7d57c2649ea801f3c58ed78ac0b80c59527dbf406aef8109383adef4",
+  "version": "2.5.7",
+  "versionCode": 20507,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.7.json",
+  "sha256": "87866bc3c7b0492c57007442511a9729fbca1a6bd41193af523d27a4726700f1",
   "minApp": 1,
-  "date": "2026-11-18",
+  "date": "2026-11-29",
   "notes": [
-    "🚀 The Graphics slider now goes way past Max: Ultra, Extreme, Insane, Cosmic and Beyond",
-    "✨ Past Max: sparkles where you tap, jelly buttons, 3D screens, a rainbow glow round the address bar, a glowing finger trail, drifting stars and an aurora, and at Beyond shooting stars and rainbow-edged glass",
-    "🔋 These use a lot more battery and can make your phone warm. Slide back any time; if you had Max before, you still have Max"
+    "👤 TP account: tap the new round button at the top of the home page and sign in with Google. Your favorites and settings then match on your iPhone, iPad and Android phone",
+    "🤝 Friends: show your friend QR or share your friend code, and friends add you in a tap. Nobody becomes your friend until you say yes",
+    "📨 Send to a friend: ⋮ › Send to a friend puts the page you’re on in their TP Browser",
+    "🔒 Your email is never shown. People only see your name and photo if they have your friend code. (No app update needed: this came with the interface update)"
   ],
   "app": {
     "version": "2.5.6",

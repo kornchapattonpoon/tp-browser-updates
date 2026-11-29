@@ -1,13 +1,14 @@
 {
-  "version": "2.4.6",
-  "versionCode": 20406,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.6.apk",
-  "sha256": "1c49aec608880ab80166edb77d4cebb0cf3070d94d3686078a52c9ac06e2a0ac",
-  "date": "2026-11-18",
+  "version": "2.4.7",
+  "versionCode": 20407,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.7.apk",
+  "sha256": "e22c57638f82db204f29dc0212b3f3911ae80aef21edcdabf3d68816ca472816",
+  "date": "2026-11-29",
   "minAndroid": 24,
   "notes": [
-    "🚀 The Graphics slider now goes way past Max: Ultra, Extreme, Insane, Cosmic and Beyond",
-    "✨ Past Max: sparkles where you tap, jelly buttons, 3D screens, a rainbow glow round the address bar, a glowing finger trail, drifting stars and an aurora, and at Beyond shooting stars and rainbow-edged glass",
-    "🔋 These use a lot more battery and can make your phone warm. Slide back any time; if you had Max before, you still have Max"
+    "👤 TP account: tap the new round button at the top of the home page and sign in with Google. Your favorites and settings then match on every phone and tablet where you sign in",
+    "🤝 Friends: show your friend QR or share your friend code, and friends add you in a tap. Nobody becomes your friend until you say yes",
+    "📨 Send to a friend: ⋮ › Send to a friend puts the page you’re on in their TP Browser",
+    "🔒 Your email is never shown. People only see your name and photo if they have your friend code"
   ]
 }

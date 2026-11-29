@@ -15,3 +15,12 @@ Every APK is signed with the same TP Browser key. Android refuses an update sign
 On the Mac, TP Browser 2.2.1 and newer check `mac/latest.json` every few hours, download the new code in the background, check its SHA-256, and switch to it when you restart. The Chromium engine stays the same; a version that needs a newer engine (`minElectron`) asks you to run the builder again instead. TP AI's key is never part of these files.
 
 **iPhone and iPad:** TP Browser isn't on the App Store, so it's sideloaded with your Apple ID. In **SideStore** or **AltStore**, add the source `https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/altstore.json` and install TP Browser from it; they keep it signed and offer new versions of the app. Or install `ios/TP-Browser-<version>.ipa` with **Sideloadly**. TP's screens also update themselves inside the app (`ios/latest.json`, verified with SHA-256).
+
+## TP accounts (sign in with Google, friends, sync)
+
+The `docs` folder is TP Browser's small website, served by GitHub Pages at `https://kornchapattonpoon.github.io/tp-browser-updates/`:
+
+- `docs/account/` is the sign-in page. TP Browser opens it in Safari or Chrome, because Google doesn't allow signing in inside an app's web view. It signs in with Firebase and hands the Google token back to TP Browser, sealed with a one-time key that only that phone knows.
+- `docs/friend/` shows friend links (`…/friend/#TP-XXXX-XXXX`) and opens them in TP Browser.
+- `docs/account/firestore.rules` are the security rules for the accounts database: who can read and write what.
+- `docs/account/config.json` is the Firebase web config. It's public by design; the rules are what protect the data. While it's missing, TP Browser says accounts are "almost ready".

@@ -1,0 +1,107 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f4f3f8;
+  --card: #ffffff;
+  --text: #1d1b26;
+  --dim: rgba(29, 27, 38, 0.62);
+  --line: rgba(29, 27, 38, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131318;
+    --card: #1d1c24;
+    --text: #f1f0f6;
+    --dim: rgba(241, 240, 246, 0.62);
+    --line: rgba(241, 240, 246, 0.14);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 24px 16px;
+  background: radial-gradient(120% 80% at 50% 0%, rgba(139, 92, 246, 0.22), transparent 60%), var(--bg);
+  color: var(--text);
+  font: 16px/1.45 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.card {
+  width: min(420px, 100%);
+  padding: 30px 24px 26px;
+  border-radius: 28px;
+  background: var(--card);
+  box-shadow: 0 1px 2px rgba(25, 20, 60, 0.06), 0 18px 50px rgba(25, 20, 60, 0.14);
+  text-align: center;
+}
+
+.logo svg {
+  width: 72px;
+  height: 72px;
+}
+
+h1 {
+  margin: 12px 0 8px;
+  font-size: 23px;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0 0 18px;
+  color: var(--dim);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 26px;
+  background: linear-gradient(135deg, #7c4dff, #3b82f6);
+  color: #fff;
+  font: 600 16.5px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(92, 64, 240, 0.3);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: #6d4ee6;
+  box-shadow: inset 0 0 0 1.5px var(--line);
+}
+
+.btn:active {
+  filter: brightness(0.92);
+}
+
+.fine {
+  margin: 16px 0 0;
+  font-size: 13px;
+}
+
+.code {
+  margin: -6px 0 20px;
+  font: 800 30px/1.2 ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  letter-spacing: 0.06em;
+}
