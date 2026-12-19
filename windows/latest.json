@@ -1,0 +1,16 @@
+{
+  "version": "2.4.7",
+  "versionCode": 20407,
+  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/windows/tp-browser-windows-2.4.7.zip",
+  "sha256": "979e1d2fcd3da515aa3612bf35082055f2d55951157204755005ab921f5f931b",
+  "date": "2026-12-19",
+  "minElectron": 35,
+  "notes": [
+    "🪟 TP Browser is on Windows: the same sidebar, TP AI, TP Shield, Focus and reader as on the Mac",
+    "👤 TP account: sign in with Google to get the same favorites and settings on your PC, Mac, phone and iPad",
+    "🤝 Friends: add friends with their friend code or friend QR, and send them pages (right-click a page › Send Page to a Friend)",
+    "📷 Scan QR codes with your PC’s camera, or from a picture",
+    "🎮 Tonpoon Arcade, TP QR, Liquid Glass and Graphics from Fastest to Beyond",
+    "⬆️ Updates itself, and keeps your tabs, favorites and settings"
+  ]
+}
