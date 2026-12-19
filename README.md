@@ -2,6 +2,8 @@
 
 New versions of **TP Browser** are published here. Installed copies of the app check this repository by themselves and offer to update, so nobody has to reinstall by hand.
 
+Website: **https://tpbrowser.github.io**
+
 | Platform | Latest version info | Download |
 | --- | --- | --- |
 | Android 7.0+ | [`android/latest.json`](android/latest.json) | `android/TP-Browser-<version>.apk` |
