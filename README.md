@@ -2,7 +2,7 @@
 
 New versions of **TP Browser** are published here. Installed copies of the app check this repository by themselves and offer to update, so nobody has to reinstall by hand.
 
-Website: **https://tpbrowser.github.io**
+Website: **https://tpbrowser.github.io**. Its download buttons serve the newest APK, IPA and Mac DMG from `tpbrowser.github.io/download/` (with `download/latest.json`), so each release also goes there.
 
 | Platform | Latest version info | Download |
 | --- | --- | --- |
