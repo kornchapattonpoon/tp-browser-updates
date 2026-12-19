@@ -1,5 +1,5 @@
 // TP Browser sign-in, in the phone's own browser (Safari or Chrome).
-// TP Browser opens this page with a one-time key in the address (#k=…&n=…&p=ios|android). We sign in with
+// TP Browser opens this page with a one-time key in the address (#k=…&n=…&p=ios|android|mac). We sign in with
 // Google through Firebase, seal Google's token with that key (tpseal.js) and hand it back to TP Browser,
 // which finishes signing in by itself. Nothing is stored here, and this page never sees your password.
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
@@ -13,7 +13,9 @@ const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams((location.hash || '').slice(1));
 const key = params.get('k') || '';
 const nonce = params.get('n') || '';
-const platform = params.get('p') === 'ios' ? 'ios' : 'android';
+const platform = ['ios', 'mac'].includes(params.get('p')) ? params.get('p') : 'android';
+// The Mac: TP Browser waits for the token at a one-time address on that same Mac (127.0.0.1:<port>).
+const port = /^\d{4,5}$/.test(params.get('r') || '') && Number(params.get('r')) >= 1024 && Number(params.get('r')) <= 65535 ? params.get('r') : '';
 const via = params.get('v') || '';
 const isAndroid = /Android/i.test(navigator.userAgent);
 
@@ -36,6 +38,7 @@ function button(text, opts) {
 
 function hashWith(extra) {
   const p = new URLSearchParams({ k: key, n: nonce, p: platform });
+  if (port) p.set('r', port);
   Object.keys(extra || {}).forEach((k) => p.set(k, extra[k]));
   return p.toString();
 }
@@ -43,11 +46,12 @@ function hashWith(extra) {
 /** The link back into TP Browser with the sealed token. */
 function backLink(box) {
   if (platform === 'ios') return 'tpbrowser://open?url=' + encodeURIComponent(DONE + '#c=' + box);
+  if (platform === 'mac') return 'http://127.0.0.1:' + port + '/tp-signin?c=' + encodeURIComponent(box);
   return 'intent://' + DONE.replace(/^https:\/\//, '') + '#c=' + box + '#Intent;scheme=https;package=com.tonpoon.tpbrowser;end';
 }
 
 async function main() {
-  if (!key || !nonce || !window.TPSeal) {
+  if (!key || !nonce || !window.TPSeal || (platform === 'mac' && !port)) {
     say('Open this from TP Browser', 'In TP Browser, tap the round button at the top of the home page, then “Sign in with Google”.');
     return;
   }
@@ -105,6 +109,14 @@ async function main() {
       if (platform === 'android' && via === 'tab') {
         // Already inside TP Browser: it notices this page and finishes signing in.
         location.replace(DONE + '#c=' + box);
+        return;
+      }
+      if (platform === 'mac') {
+        // TP Browser on this Mac finishes signing in by itself.
+        say('✓ Signed in' + (who ? ' as ' + who : ''), 'Going back to TP Browser…');
+        button('Back to TP Browser', { href: backLink(box) });
+        $('fine').textContent = 'If nothing happens, click the button.';
+        location.href = backLink(box);
         return;
       }
       say('✓ Signed in' + (who ? ' as ' + who : ''), 'Last step: go back to TP Browser to finish.');

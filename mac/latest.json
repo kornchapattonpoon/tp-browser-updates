@@ -1,12 +1,16 @@
 {
-  "version": "2.2.1",
-  "versionCode": 20201,
-  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/mac/tp-browser-mac-2.2.1.zip",
-  "sha256": "dc5ea4ceaa60a2be9242fe32f586d9c97e18533a3c659ebf9f81d6861262b635",
-  "date": "2026-11-01",
+  "version": "2.4.7",
+  "versionCode": 20407,
+  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/mac/tp-browser-mac-2.4.7.zip",
+  "sha256": "1b0f696bd7596b55b7c1c1df662230907757bf3a06475ae1282e1834c7352227",
+  "date": "2026-12-19",
   "minElectron": 35,
   "notes": [
-    "🗣️ Ask TP AI out loud: click 🎤, speak, and it answers out loud too. Type your question and it stays quiet",
-    "🔄 TP Browser now updates itself. New versions download in the background and finish when you restart (Settings → Updates)"
+    "👤 TP account: sign in with Google (in Safari) to get the same favorites and settings on your Mac, phone and iPad. Click the round button at the bottom of the sidebar",
+    "🤝 Friends: add friends with their friend code or friend QR, and send them pages (right-click a page › Send Page to a Friend)",
+    "📷 Scan QR codes with your Mac’s camera, or from a picture (choose one, drop it or paste it). Wi-Fi codes show the password, ready to copy",
+    "✦ TP QR: share a page as a QR code in TP’s colours. Only TP Browser’s scanner opens it, with a special animation",
+    "🎮 Tonpoon Arcade: games that work offline, with TP Blocks built in and more to download (⌘K › Tonpoon Arcade)",
+    "✨ Liquid Glass: see-through glass everywhere, and Settings › Graphics goes from Fastest to Max, then Ultra, Extreme, Insane, Cosmic and Beyond"
   ]
 }

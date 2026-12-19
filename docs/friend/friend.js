@@ -12,8 +12,20 @@
     b.removeAttribute('href');
     return;
   }
+  var mac = /Macintosh/.test(navigator.userAgent) && !(navigator.maxTouchPoints > 1); // (iPads say "Macintosh" too)
   if (/Android/i.test(navigator.userAgent)) {
     b.href = 'intent://' + here.replace(/^https:\/\//, '') + '#Intent;scheme=https;package=com.tonpoon.tpbrowser;end';
+  } else if (mac) {
+    // TP Browser for Mac: copy the code, then add it in TP Browser (or open this link in TP Browser).
+    b.textContent = 'Copy code';
+    b.removeAttribute('href');
+    b.setAttribute('role', 'button');
+    b.addEventListener('click', function () {
+      var done = function () { b.textContent = 'Copied ✓'; };
+      if (navigator.clipboard) navigator.clipboard.writeText(code).then(done, function () {});
+    });
+    var fine = document.querySelector('.fine');
+    if (fine) fine.textContent = 'In TP Browser on your Mac: click the round button at the bottom of the sidebar › Add a friend, and paste the code. Or open this link in TP Browser.';
   } else {
     b.href = 'tpbrowser://open?url=' + encodeURIComponent(here);
   }
