@@ -1,14 +1,14 @@
 {
-  "version": "2.5.9",
-  "versionCode": 20509,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.9.json",
-  "sha256": "4ea203f313fc1cc6c918211857d91dfdbed16cf889e2be0185537556e8ad3fc2",
+  "version": "2.6.0",
+  "versionCode": 20600,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.6.0.json",
+  "sha256": "6ea342729246a0aa2e6e7b22196d1d3fe46f4a21c9b3ee0478f04ee1862af0c3",
   "minApp": 1,
   "date": "2026-12-20",
   "notes": [
-    "🔎 TP Search is now your search engine. It’s TP Browser’s own: search from the address bar for web results, a TP AI overview that answers questions (with its sources), and instant answers for sums, conversions, currencies, the weather and the time",
-    "📚 People, places and things get a Wikipedia card, and there are Images, News and Videos tabs",
-    "🌐 Update the TP Browser app in SideStore or AltStore too, for web results from the whole web. Prefer your old search engine? Settings › Search engine"
+    "🛠️ TP Search now gets results from the whole web. Before, they couldn’t get through inside the app, so you saw “You seem to be offline” even with internet",
+    "✏️ Spelled something wrong? TP Search asks “Did you mean…?”, and when nothing matches it shows results for the right spelling",
+    "📲 Still only seeing Wikipedia results? Update the TP Browser app in SideStore or AltStore (app 2.5.8 or newer)"
   ],
   "app": {
     "version": "2.5.8",
