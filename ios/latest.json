@@ -1,14 +1,14 @@
 {
-  "version": "2.5.8",
-  "versionCode": 20508,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.8.json",
-  "sha256": "e0da55b2973b96471a3a53a7393928fa01f4a110a2568593b157b127a309762f",
+  "version": "2.5.9",
+  "versionCode": 20509,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.9.json",
+  "sha256": "4ea203f313fc1cc6c918211857d91dfdbed16cf889e2be0185537556e8ad3fc2",
   "minApp": 1,
   "date": "2026-12-20",
   "notes": [
-    "🔎 TP Search: TP Browser’s own search engine. Search from the address bar and get web results, a TP AI overview that answers questions (with its sources), and instant answers for sums, conversions, currencies, the weather and the time",
+    "🔎 TP Search is now your search engine. It’s TP Browser’s own: search from the address bar for web results, a TP AI overview that answers questions (with its sources), and instant answers for sums, conversions, currencies, the weather and the time",
     "📚 People, places and things get a Wikipedia card, and there are Images, News and Videos tabs",
-    "⚙️ Already using TP Browser? Switch to it in Settings › Search engine › TP Search. Update the app in SideStore or AltStore too, for web results from the whole web"
+    "🌐 Update the TP Browser app in SideStore or AltStore too, for web results from the whole web. Prefer your old search engine? Settings › Search engine"
   ],
   "app": {
     "version": "2.5.8",

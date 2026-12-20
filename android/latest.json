@@ -1,13 +1,13 @@
 {
-  "version": "2.4.8",
-  "versionCode": 20408,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.8.apk",
-  "sha256": "3bc5fc4b13af95b4ec41dfcea284721e2d92c03ce9d6ac357837586250b58877",
+  "version": "2.4.9",
+  "versionCode": 20409,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.9.apk",
+  "sha256": "b4dd4d938aa1aedfb36c687e790ae82c83a59d852b48f0dce2ded0888791838e",
   "date": "2026-12-20",
   "minAndroid": 24,
   "notes": [
-    "🔎 TP Search: TP Browser’s own search engine. Search from the address bar and get web results, a TP AI overview that answers questions (with its sources), and instant answers for sums, conversions, currencies, the weather and the time",
+    "🔎 TP Search is now your search engine. It’s TP Browser’s own: search from the address bar for web results, a TP AI overview that answers questions (with its sources), and instant answers for sums, conversions, currencies, the weather and the time",
     "📚 People, places and things get a Wikipedia card, and there are Images, News and Videos tabs",
-    "⚙️ Already using TP Browser? Switch to it in Settings › Search engine › TP Search. Your other settings stay the same"
+    "↩️ Prefer your old search engine? Pick it in Settings › Search engine and it stays that way"
   ]
 }
