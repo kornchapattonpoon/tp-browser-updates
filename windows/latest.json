@@ -1,14 +1,11 @@
 {
-  "version": "2.4.8",
-  "versionCode": 20408,
-  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/windows/tp-browser-windows-2.4.8.zip",
-  "sha256": "3602d44d3cb0bcaee2c4737a418888f7defd4044a4cd7511e8f236265a2db4e6",
+  "version": "2.4.9",
+  "versionCode": 20409,
+  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/windows/tp-browser-windows-2.4.9.zip",
+  "sha256": "26e23fa0869a5317d3ddb95114722fb8af1516ba8f8aacf30808647244957dc7",
   "date": "2026-12-20",
   "minElectron": 35,
   "notes": [
-    "🔎 TP Search is now your search engine: TP Browser’s own. It gives TP AI answers with their sources, instant answers for sums, conversions, currencies, weather and time, and results",
-    "📚 People, places and things get a Wikipedia card, and there are Images, News and Videos tabs",
-    "🌐 Results come from Wikipedia here for now. Downloading the newest TP Browser from tpbrowser.github.io adds results from the whole web",
-    "↩️ Prefer your old search engine? Pick it in Settings › Search engine and it stays that way"
+    "✏️ Spelled something wrong? TP Search asks “Did you mean…?”, and when nothing matches it shows results for the right spelling"
   ]
 }
