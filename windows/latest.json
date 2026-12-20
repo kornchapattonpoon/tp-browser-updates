@@ -1,16 +1,14 @@
 {
-  "version": "2.4.7",
-  "versionCode": 20407,
-  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/windows/tp-browser-windows-2.4.7.zip",
-  "sha256": "979e1d2fcd3da515aa3612bf35082055f2d55951157204755005ab921f5f931b",
-  "date": "2026-12-19",
+  "version": "2.4.8",
+  "versionCode": 20408,
+  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/windows/tp-browser-windows-2.4.8.zip",
+  "sha256": "3602d44d3cb0bcaee2c4737a418888f7defd4044a4cd7511e8f236265a2db4e6",
+  "date": "2026-12-20",
   "minElectron": 35,
   "notes": [
-    "🪟 TP Browser is on Windows: the same sidebar, TP AI, TP Shield, Focus and reader as on the Mac",
-    "👤 TP account: sign in with Google to get the same favorites and settings on your PC, Mac, phone and iPad",
-    "🤝 Friends: add friends with their friend code or friend QR, and send them pages (right-click a page › Send Page to a Friend)",
-    "📷 Scan QR codes with your PC’s camera, or from a picture",
-    "🎮 Tonpoon Arcade, TP QR, Liquid Glass and Graphics from Fastest to Beyond",
-    "⬆️ Updates itself, and keeps your tabs, favorites and settings"
+    "🔎 TP Search is now your search engine: TP Browser’s own. It gives TP AI answers with their sources, instant answers for sums, conversions, currencies, weather and time, and results",
+    "📚 People, places and things get a Wikipedia card, and there are Images, News and Videos tabs",
+    "🌐 Results come from Wikipedia here for now. Downloading the newest TP Browser from tpbrowser.github.io adds results from the whole web",
+    "↩️ Prefer your old search engine? Pick it in Settings › Search engine and it stays that way"
   ]
 }

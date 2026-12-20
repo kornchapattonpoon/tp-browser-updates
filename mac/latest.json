@@ -1,16 +1,14 @@
 {
-  "version": "2.4.7",
-  "versionCode": 20407,
-  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/mac/tp-browser-mac-2.4.7.zip",
-  "sha256": "1b0f696bd7596b55b7c1c1df662230907757bf3a06475ae1282e1834c7352227",
-  "date": "2026-12-19",
+  "version": "2.4.8",
+  "versionCode": 20408,
+  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/mac/tp-browser-mac-2.4.8.zip",
+  "sha256": "3602d44d3cb0bcaee2c4737a418888f7defd4044a4cd7511e8f236265a2db4e6",
+  "date": "2026-12-20",
   "minElectron": 35,
   "notes": [
-    "👤 TP account: sign in with Google (in Safari) to get the same favorites and settings on your Mac, phone and iPad. Click the round button at the bottom of the sidebar",
-    "🤝 Friends: add friends with their friend code or friend QR, and send them pages (right-click a page › Send Page to a Friend)",
-    "📷 Scan QR codes with your Mac’s camera, or from a picture (choose one, drop it or paste it). Wi-Fi codes show the password, ready to copy",
-    "✦ TP QR: share a page as a QR code in TP’s colours. Only TP Browser’s scanner opens it, with a special animation",
-    "🎮 Tonpoon Arcade: games that work offline, with TP Blocks built in and more to download (⌘K › Tonpoon Arcade)",
-    "✨ Liquid Glass: see-through glass everywhere, and Settings › Graphics goes from Fastest to Max, then Ultra, Extreme, Insane, Cosmic and Beyond"
+    "🔎 TP Search is now your search engine: TP Browser’s own. It gives TP AI answers with their sources, instant answers for sums, conversions, currencies, weather and time, and results",
+    "📚 People, places and things get a Wikipedia card, and there are Images, News and Videos tabs",
+    "🌐 Results come from Wikipedia here for now. Downloading the newest TP Browser from tpbrowser.github.io adds results from the whole web",
+    "↩️ Prefer your old search engine? Pick it in Settings › Search engine and it stays that way"
   ]
 }
