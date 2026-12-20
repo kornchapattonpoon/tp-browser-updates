@@ -1,11 +1,11 @@
 {
-  "version": "2.4.9",
-  "versionCode": 20409,
-  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/mac/tp-browser-mac-2.4.9.zip",
-  "sha256": "26e23fa0869a5317d3ddb95114722fb8af1516ba8f8aacf30808647244957dc7",
+  "version": "2.5.1",
+  "versionCode": 20501,
+  "zip": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/mac/tp-browser-mac-2.5.1.zip",
+  "sha256": "83874e4d0c9d92219a8f4a177748939d9627e5a5acb748e8a3e2c0895cf93b95",
   "date": "2026-12-20",
   "minElectron": 35,
   "notes": [
-    "✏️ Spelled something wrong? TP Search asks “Did you mean…?”, and when nothing matches it shows results for the right spelling"
+    "🔍 Your searches use Google again, unless you picked another search engine. Change it any time in Settings › Search engine"
   ]
 }

@@ -13,19 +13,19 @@
       "bundleIdentifier": "com.tonpoon.tpbrowser",
       "developerName": "Tonpoon",
       "subtitle": "Fast, private, focused. With TP AI.",
-      "localizedDescription": "Tonpoon's own web browser: Spaces for School, Games and Personal tabs, TP Shield (blocks ads and trackers), Focus mode, reader view with read-aloud, dark mode for websites, and TP Search, its own search engine with TP AI answers, and TP AI, a free assistant that can read pages and open sites for you. Tap 🎤 to ask out loud and it answers out loud. Updates itself.",
+      "localizedDescription": "Tonpoon's own web browser: Spaces for School, Games and Personal tabs, TP Shield (blocks ads and trackers), Focus mode, reader view with read-aloud, dark mode for websites, and TP AI, a free assistant that can read pages and open sites for you. Tap 🎤 to ask out loud and it answers out loud. Updates itself.",
       "iconURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/icon.png",
       "tintColor": "#7C5CFF",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "2.5.8",
-          "buildVersion": "9",
+          "version": "2.5.9",
+          "buildVersion": "10",
           "date": "2026-12-20",
-          "localizedDescription": "🔎 TP Search: TP Browser’s own search engine. Search from the address bar and get web results, a TP AI overview that answers questions (with its sources), and instant answers for sums, conversions, currencies, the weather and the time\n📚 People, places and things get a Wikipedia card, and there are Images, News and Videos tabs\n🌐 This app update adds web results from the whole web to TP Search",
-          "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.8.ipa",
-          "size": 426659,
+          "localizedDescription": "🔍 Your searches use Google again, unless you picked another search engine. Change it any time in Settings › Search engine",
+          "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.9.ipa",
+          "size": 402174,
           "minOSVersion": "15.0"
         },
         {
@@ -129,11 +129,11 @@
           "NSSpeechRecognitionUsageDescription": "Turns what you say into text when you tap 🎤 in search or TP AI."
         }
       },
-      "version": "2.5.8",
+      "version": "2.5.9",
       "versionDate": "2026-12-20",
-      "versionDescription": "🔎 TP Search: TP Browser’s own search engine. Search from the address bar and get web results, a TP AI overview that answers questions (with its sources), and instant answers for sums, conversions, currencies, the weather and the time\n📚 People, places and things get a Wikipedia card, and there are Images, News and Videos tabs\n🌐 This app update adds web results from the whole web to TP Search",
-      "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.8.ipa",
-      "size": 426659
+      "versionDescription": "🔍 Your searches use Google again, unless you picked another search engine. Change it any time in Settings › Search engine",
+      "downloadURL": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.9.ipa",
+      "size": 402174
     }
   ],
   "news": []

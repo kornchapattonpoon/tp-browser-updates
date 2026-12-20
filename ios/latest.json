@@ -1,21 +1,19 @@
 {
-  "version": "2.6.0",
-  "versionCode": 20600,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.6.0.json",
-  "sha256": "6ea342729246a0aa2e6e7b22196d1d3fe46f4a21c9b3ee0478f04ee1862af0c3",
+  "version": "2.6.1",
+  "versionCode": 20601,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.6.1.json",
+  "sha256": "feb99aac5a85ffa5e61b51c04915cc695603bf22c69c414fbc8de38dd8f3f4af",
   "minApp": 1,
   "date": "2026-12-20",
   "notes": [
-    "🛠️ TP Search now gets results from the whole web. Before, they couldn’t get through inside the app, so you saw “You seem to be offline” even with internet",
-    "✏️ Spelled something wrong? TP Search asks “Did you mean…?”, and when nothing matches it shows results for the right spelling",
-    "📲 Still only seeing Wikipedia results? Update the TP Browser app in SideStore or AltStore (app 2.5.8 or newer)"
+    "🔍 Your searches use Google again, unless you picked another search engine. Change it any time in Settings › Search engine"
   ],
   "app": {
-    "version": "2.5.8",
-    "build": 9,
-    "ipa": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.8.ipa",
-    "sha256": "80a40f963eac57d4c55101ac1c9c284ac3ed85e89793627832c0025e118b4e99",
-    "size": 426659,
+    "version": "2.5.9",
+    "build": 10,
+    "ipa": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.9.ipa",
+    "sha256": "0ed052a14d118854a70f86253e8ef3b7e4098eb0914800a23b2016711d35d3a2",
+    "size": 402174,
     "minOS": "15.0"
   },
   "source": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/altstore.json"

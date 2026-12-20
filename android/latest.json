@@ -1,12 +1,11 @@
 {
-  "version": "2.5.0",
-  "versionCode": 20500,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.5.0.apk",
-  "sha256": "9683ac9a56e5b4b7cbad0e1273d494e7e63c0a7f8f7ead1617a767e009cf1bbe",
+  "version": "2.5.1",
+  "versionCode": 20501,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.5.1.apk",
+  "sha256": "8d692e5b2f5b74127c77ad53e80beca82492ad6676dcf901dd021d5d455c9727",
   "date": "2026-12-20",
   "minAndroid": 24,
   "notes": [
-    "🛠️ TP Search now gets results from the whole web. Before, they couldn’t get through inside the app, so you saw “You seem to be offline” even with internet",
-    "✏️ Spelled something wrong? TP Search asks “Did you mean…?”, and when nothing matches it shows results for the right spelling"
+    "🔍 Your searches use Google again, unless you picked another search engine. Change it any time in Settings › Search engine"
   ]
 }
