@@ -1,22 +1,21 @@
 {
-  "version": "2.5.7",
-  "versionCode": 20507,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.7.json",
-  "sha256": "87866bc3c7b0492c57007442511a9729fbca1a6bd41193af523d27a4726700f1",
+  "version": "2.5.8",
+  "versionCode": 20508,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.5.8.json",
+  "sha256": "e0da55b2973b96471a3a53a7393928fa01f4a110a2568593b157b127a309762f",
   "minApp": 1,
-  "date": "2026-11-29",
+  "date": "2026-12-20",
   "notes": [
-    "👤 TP account: tap the new round button at the top of the home page and sign in with Google. Your favorites and settings then match on your iPhone, iPad and Android phone",
-    "🤝 Friends: show your friend QR or share your friend code, and friends add you in a tap. Nobody becomes your friend until you say yes",
-    "📨 Send to a friend: ⋮ › Send to a friend puts the page you’re on in their TP Browser",
-    "🔒 Your email is never shown. People only see your name and photo if they have your friend code. (No app update needed: this came with the interface update)"
+    "🔎 TP Search: TP Browser’s own search engine. Search from the address bar and get web results, a TP AI overview that answers questions (with its sources), and instant answers for sums, conversions, currencies, the weather and the time",
+    "📚 People, places and things get a Wikipedia card, and there are Images, News and Videos tabs",
+    "⚙️ Already using TP Browser? Switch to it in Settings › Search engine › TP Search. Update the app in SideStore or AltStore too, for web results from the whole web"
   ],
   "app": {
-    "version": "2.5.6",
-    "build": 8,
-    "ipa": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.6.ipa",
-    "sha256": "4e195872d06983770503293d4680a8625b0177a23ad3ec35e970d913816cb52e",
-    "size": 375926,
+    "version": "2.5.8",
+    "build": 9,
+    "ipa": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/TP-Browser-2.5.8.ipa",
+    "sha256": "80a40f963eac57d4c55101ac1c9c284ac3ed85e89793627832c0025e118b4e99",
+    "size": 426659,
     "minOS": "15.0"
   },
   "source": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/altstore.json"

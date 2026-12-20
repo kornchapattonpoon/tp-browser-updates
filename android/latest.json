@@ -1,14 +1,13 @@
 {
-  "version": "2.4.7",
-  "versionCode": 20407,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.7.apk",
-  "sha256": "e22c57638f82db204f29dc0212b3f3911ae80aef21edcdabf3d68816ca472816",
-  "date": "2026-11-29",
+  "version": "2.4.8",
+  "versionCode": 20408,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/android/TP-Browser-2.4.8.apk",
+  "sha256": "3bc5fc4b13af95b4ec41dfcea284721e2d92c03ce9d6ac357837586250b58877",
+  "date": "2026-12-20",
   "minAndroid": 24,
   "notes": [
-    "👤 TP account: tap the new round button at the top of the home page and sign in with Google. Your favorites and settings then match on every phone and tablet where you sign in",
-    "🤝 Friends: show your friend QR or share your friend code, and friends add you in a tap. Nobody becomes your friend until you say yes",
-    "📨 Send to a friend: ⋮ › Send to a friend puts the page you’re on in their TP Browser",
-    "🔒 Your email is never shown. People only see your name and photo if they have your friend code"
+    "🔎 TP Search: TP Browser’s own search engine. Search from the address bar and get web results, a TP AI overview that answers questions (with its sources), and instant answers for sums, conversions, currencies, the weather and the time",
+    "📚 People, places and things get a Wikipedia card, and there are Images, News and Videos tabs",
+    "⚙️ Already using TP Browser? Switch to it in Settings › Search engine › TP Search. Your other settings stay the same"
   ]
 }
