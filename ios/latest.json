@@ -1,12 +1,14 @@
 {
-  "version": "2.6.1",
-  "versionCode": 20601,
-  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.6.1.json",
-  "sha256": "feb99aac5a85ffa5e61b51c04915cc695603bf22c69c414fbc8de38dd8f3f4af",
+  "version": "2.6.2",
+  "versionCode": 20602,
+  "apk": "https://raw.githubusercontent.com/kornchapattonpoon/tp-browser-updates/main/ios/tp-browser-ios-ui-2.6.2.json",
+  "sha256": "1df2efa7101fa46a560ba4416e0a7a476af1dcfb0f3b73a2618052cc4a4a0668",
   "minApp": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "notes": [
-    "🔍 Your searches use Google again, unless you picked another search engine. Change it any time in Settings › Search engine"
+    "📚 TP Study: TP AI turns any web page, a topic or your own notes into flashcards and a quiz. Tap ⋮ › Study this page, or TP Study on the home page",
+    "🧠 Cards you know come back later and cards you miss come back sooner, so a few minutes a day is enough. Keep your 🔥 streak going",
+    "✅ Quizzes show the right answer and why, and remember your best score. Thai or English, 10 to 20 cards, all saved on your device"
   ],
   "app": {
     "version": "2.5.9",
